@@ -1,0 +1,8 @@
+Källa: https://privat.bahnhof.se/wb153918/joakim/rydberg/sagan/
+Hämtad 2026-10-09.
+Rydbergs berättelse: kapitel 1–75 i textens ordning, med äldre stavning bevarad.
+Utelämnat: Lars Krumlindes förord från 1993, utgivarens avslutande not och dess notsiffra ¹, webbplatsens utformning.
+Endast blanksteg och digital sidindelning har anpassats. Kursiveringar bevaras.
+Nätversionen har två avsnitt numrerade 31 och inget numrerat 32; källans numrering är bevarad. Alla 75 avsnitt finns med.
+Nätversionen är en digital avskrift; den har inte jämförts med originalmanuskriptet. Eventuella avskriftsfel kan därför finnas kvar.
+SHA256 för hämtad HTML: 66a62fbad2fc196e3ff4d000501741124304b95423e24edb08d8e7d51f550bbf

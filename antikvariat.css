@@ -1,0 +1,56 @@
+.shop-hotspot{position:absolute;display:block;padding:0;border:0;border-radius:4px;background:transparent;cursor:pointer}
+#bookseller{left:42%;top:12%;width:27%;height:49%}
+#shop-bell{left:37.4%;top:63.7%;width:5.4%;height:7%;min-width:24px;min-height:24px;transform:translate(-50%,-50%)}
+#register-book{left:52.5%;top:61%;width:16.5%;height:7%;min-height:24px}
+.shop-hotspot:hover{box-shadow:0 0 15px #f4c78290}
+.shop-hotspot:focus-visible{outline:2px solid #fff1c9}
+.register{
+  display:grid;
+  place-items:center;
+  min-height:100svh;
+  margin:0;
+  background-color:#231b16;
+  background-image:linear-gradient(#100a0860,#100a0860),url('antikvariat-interior-med-hundar.png');
+  background-position:center;
+  background-size:cover;
+  color:#332419;
+  font:1.08rem/1.5 Georgia,serif;
+}
+.register main{
+  box-sizing:border-box;
+  width:min(720px,calc(100% - 28px));
+  max-height:90svh;
+  overflow:auto;
+  padding:clamp(1.1rem,6vw,3rem);
+  border:1px solid #c3b497;
+  background:#f4ead7;
+  box-shadow:0 20px 80px #0009;
+}
+.register h1{font-size:clamp(2rem,7vw,3rem);margin:1.2rem 0 .25rem}
+.register a{color:#673917;text-underline-offset:.18em}
+.register label{display:block;margin-top:1.5rem;font-weight:bold}
+.register input{box-sizing:border-box;width:100%;margin-top:.35rem;padding:.65rem;color:#332419;background:#fffbf1;border:1px solid #917659;border-radius:.25rem;font:inherit}
+#result-count{min-height:1.5em}
+#titles{list-style:none;margin:0;padding:0}
+#titles li{border-top:1px solid #d2bfa3;padding:.65rem 0}
+#bookseller-speech a{color:#8dc8ff;text-decoration:underline;text-underline-offset:.15em}
+
+#hemliga-boken{left:94.2%;top:66.9%;width:9.3%;height:7.1%;min-width:24px;min-height:24px;transform:translate(-50%,-50%)}
+html:not([data-cryptex-solved]) [data-cryptex-required]{display:none}
+html[data-cryptex-solved] .book-locked{display:none}
+.book-locked{
+  position:fixed;
+  top:50%;
+  left:50%;
+  width:max-content;
+  max-width:calc(100% - 32px);
+  margin:0;
+  transform:translate(-50%,-50%);
+  color:#f2e9d7;
+}
+
+.church-key-pickup{left:56.5%;top:27%;width:22%;height:46%}
+html:not([data-church-key-collected]) .book-without-key,
+html[data-church-key-collected] .book-with-key,
+html[data-church-key-collected] .church-key-pickup{display:none}
+

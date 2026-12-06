@@ -1,0 +1,84 @@
+{
+  "title": "Svit 2",
+  "duration": 356.58,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Khepri och havet",
+      "start": 7.0,
+      "speech_start": 8.0,
+      "end": 48.58,
+      "source": "1- Khepri och havet.wav",
+      "source_trim_start_seconds": 0.54,
+      "source_trim_end_seconds": 42.12,
+      "gain_db": 3.79,
+      "first_word_offset": 1.0,
+      "last_word_offset": 39.98
+    },
+    {
+      "number": 2,
+      "title": "Tidstonika",
+      "start": 52.98,
+      "speech_start": 53.98,
+      "end": 101.06,
+      "source": "2- Tidstonika.wav",
+      "source_trim_start_seconds": 1.02,
+      "source_trim_end_seconds": 49.1,
+      "gain_db": 4.32,
+      "first_word_offset": 1.0,
+      "last_word_offset": 46.48
+    },
+    {
+      "number": 3,
+      "title": "Richat",
+      "start": 105.96,
+      "speech_start": 106.96,
+      "end": 154.0,
+      "source": "3- Richat.wav",
+      "source_trim_start_seconds": 1.4,
+      "source_trim_end_seconds": 49.44,
+      "gain_db": 2.74,
+      "first_word_offset": 1.0,
+      "last_word_offset": 46.44
+    },
+    {
+      "number": 4,
+      "title": "Det vackra västern",
+      "start": 158.4,
+      "speech_start": 159.4,
+      "end": 208.6,
+      "source": "4- Det vackra västern.wav",
+      "source_trim_start_seconds": 1.24,
+      "source_trim_end_seconds": 51.44,
+      "gain_db": 3.22,
+      "first_word_offset": 1.0,
+      "last_word_offset": 48.6
+    },
+    {
+      "number": 5,
+      "title": "Tillblivelser",
+      "start": 214.0,
+      "speech_start": 215.0,
+      "end": 280.16,
+      "source": "5- Tillblivelser.wav",
+      "source_trim_start_seconds": 2.28,
+      "source_trim_end_seconds": 68.44,
+      "gain_db": 3.44,
+      "first_word_offset": 1.0,
+      "last_word_offset": 64.56
+    },
+    {
+      "number": 6,
+      "title": "Atum bortom natten",
+      "start": 285.06,
+      "speech_start": 286.06,
+      "end": 343.58,
+      "source": "6 - Atum bortom natten.wav",
+      "source_trim_start_seconds": 1.36,
+      "source_trim_end_seconds": 59.88,
+      "gain_db": 2.36,
+      "first_word_offset": 1.0,
+      "last_word_offset": 56.92
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+(() => {
+  'use strict';
+  const plane=document.getElementById('owl-plane');
+  if(!plane)return;
+  // Free Swedish adaptation of opening motifs in the public-domain original.
+  // Source: https://ca.wikisource.org/wiki/Scachs_d%27amor (stanzas 1–21).
+  const people={castellvi:'Castellví',vinyoles:'Vinyoles'};
+  const scenes={
+    c0:{who:'castellvi',move:'Mars · de röda pjäserna',narration:'Castellví lägger tassen intill sin kung.',line:'Min kung är förnuftet. Damen är min vilja. Tornen bär mina begär, och springarna får sköta berömmet.\n\nJag har alltså ordnat det så att förnuftet sitter längst bak medan viljan kan röra sig nästan vart som helst.',next:'v0',aside:'symbols-c'},
+    v0:{who:'vinyoles',move:'Venus · de gröna pjäserna',narration:'Vinyoles betraktar pjäserna på sin sida av brädet.',line:'Då håller jag min heder här, vid kungen. Damen får vara skönheten. Mina löpare är blickar, och bönderna är artigheter.\n\nVi får se hur varsamt du behandlar dem.',next:'c1',aside:'symbols-v'},
+    c1:{who:'castellvi',move:'1. e4 · Ett första närmande',narration:'Castellví pekar på kungens bonde och de två rutorna framför den.',line:'Två steg fram. Jag skickar en liten tjänst före mig. Förnuftet får se ut över brädet, och min vilja får en väg att gå.\n\nDet behövs inte mycket för att börja närma sig någon.',next:'v1'},
+    v1:{who:'vinyoles',move:'1. …d5 · Artigheten svarar',narration:'Vinyoles följer samma linje från sin sida.',line:'Och jag möter dig med en artighet. Men ta inte ett steg framåt för en inbjudan att gå hela vägen.\n\nDet står fortfarande en bonde mellan oss.',next:'c2'},
+    c2:{who:'castellvi',move:'2. exd5 · Ett steg för långt',narration:'Castellví visar var bönderna möts.',line:'Din artighet gav mig mod. Jag tog platsen du erbjöd.\n\nKanske borde jag ha frågat om det verkligen var en plats du erbjöd. Men då hade du hunnit tänka efter.',next:'v2'},
+    v2:{who:'vinyoles',move:'2. …Dxd5 · Skönheten träder fram',narration:'Vinyoles rör lätt vid sin dam.',line:'Nu tänker jag efter åt oss båda. Skönheten lämnar sin plats och tar bort din alltför ivriga tjänare.\n\nDet är klokt att se vart man går innan man visar hur gärna man vill dit.',next:'c3'},
+    c3:{who:'castellvi',move:'3. Sc3 · Berömmet närmar sig',narration:'Castellví låter en tass vila vid springaren.',line:'Då skickar jag berömmet. Det rör sig krokigt, men det kommer fram.\n\nJag vill behaga din dam, inte förolämpa henne. Att hon måste flytta på sig är en olycklig följd av min vältalighet.',next:'v3'},
+    v3:{who:'vinyoles',move:'3. …Dd8 · Avståndet återställs',narration:'Vinyoles visar damens väg tillbaka.',line:'Hon går hem. Heder är lättare att bevara om man inte stannar för att höra varje komplimang till slut.\n\nDu kan kalla det en reträtt. Jag kallar det att själv välja avståndet.',next:'c4'},
+    c4:{who:'castellvi',move:'4. Lc4 · En tanke på avstånd',narration:'Castellví följer en diagonal över brädet.',line:'Då får en tanke gå i mitt ställe. Den kan stå en bit bort och ändå se dig.\n\nJag märker att mina tjänster och mitt beröm inte har gjort det intryck jag tänkte mig.',next:'v4'},
+    v4:{who:'vinyoles',move:'4. …Sf6 · Ett förbehåll',narration:'Vinyoles pekar på springaren mellan dem.',line:'Skönheten behöver kunna säga nej även när någon har ansträngt sig. Därför går mitt förbehåll ut och möter din tanke.\n\nElden brinner av sig själv. Vattnet behöver inte be om ursäkt för att det svalkar.',next:'c5'},
+    c5:{who:'castellvi',move:'5. Sf3 · Ett annat tonfall',narration:'Castellví återvänder med blicken till sin kung innan han svarar.',line:'Då ber jag förnuftet om ett annat tonfall. Inget långt svärd den här gången. Bara några väl valda ord.\n\nDet är märkligt hur lite beröm kostar och hur långt man hoppas komma med det.',next:'v5'},
+    v5:{who:'vinyoles',move:'5. …Lg4 · Blicken svarar',narration:'Vinyoles låter blicken gå från Castellví till den långa diagonalen.',line:'Söta ord kan ha en bitter kärna. Jag svarar med en blick. Den når din springare utan att jag behöver lova dig något.\n\nDu ville bli sedd. Nu blir du det.',next:'c6'},
+    c6:{who:'castellvi',move:'6. h3 · En fråga till blicken',narration:'Castellví pekar på bonden framför löparen.',line:'Då skickar jag ännu en liten tjänst för att möta blicken.\n\nDen ser ut som en fråga: tänker du stanna där? På brädet blir en sådan fråga lätt ett hot.',next:'v6'},
+    v6:{who:'vinyoles',move:'6. …Lxf3 · Ett svar utan ord',narration:'Vinyoles visar hur löparen når springaren.',line:'Jag tar ditt beröm med min blick. Det var ju berömmet som bad om ett svar.\n\nNu får din vilja bestämma vad den tänker göra med det.',next:null}
+  };
+  const asides={
+    'symbols-c':{who:'castellvi',move:'Om pjäserna',narration:'Castellví ordnar de slagna pjäserna bredvid brädet.',line:'I dikten är mina löpare tankar, mina springare lovord och mina bönder tjänster. Samma drag kan alltså vara både ett angrepp och en uppvaktning.\n\nDet beror delvis på vem du frågar.'},
+    'symbols-v':{who:'vinyoles',move:'Om pjäserna',narration:'Vinyoles pekar på sin kung.',line:'På min sida är det hedern som ska försvaras. Blickarna kan svara på berömmet, men det innebär inte att allt annat också har getts bort.'},
+    fenollar:{who:'vinyoles',move:'Var är Fenollar?',narration:'Vinyoles ser bort från brädet och mot dörren.',line:'Han är sen till partiet. Vi vet inte var han är.\n\nHan skulle ha varit här för att hålla reda på reglerna. Nu får vi klara oss själva tills han dyker upp.'},
+    poem:{who:'castellvi',move:'Om Scachs d’amor',narration:'Castellví ser upp från brädet.',line:'I den gamla dikten spelar vi Mars och Venus. Vi turas om med våra strofer och där förklarar Fenollar reglerna som Merkurius. Men här har han inte dykt upp.\n\nHär hör du en fri bearbetning av öppningen. Orden är svenska och nya; dragen och pjäsernas dubbla betydelser kommer från dikten.'}
+  };
+  for(const scene of Object.values(scenes))if(scene.next&&!scenes[scene.next])throw Error('Missing dialogue scene');
+  const dialog=document.createElement('dialog');dialog.id='mice-conversation';dialog.className='owl-conversation mice-conversation';dialog.setAttribute('aria-labelledby','mouse-title');
+  dialog.innerHTML='<header class="owl-header"><div><p class="owl-eyebrow" id="mouse-eyebrow"></p><h2 id="mouse-title"></h2></div><button type="button" class="owl-close" aria-label="Avsluta samtalet med mössen">×</button></header><div aria-live="polite" aria-atomic="true"><p class="mouse-narration"></p><p class="mouse-line"></p></div><div class="owl-choices"></div><footer class="owl-source">Fritt efter <a href="https://ca.wikisource.org/wiki/Scachs_d%27amor" target="_blank" rel="noopener noreferrer">Scachs d’amor, omkring 1475 ↗</a> · Utvalda motiv ur diktens öppning.</footer>';
+  document.body.append(dialog);
+  let opener,current='c0';
+  const choices=dialog.querySelector('.owl-choices');
+  function button(label,action,cls){const b=document.createElement('button');b.type='button';b.textContent=label;if(cls)b.className=cls;b.addEventListener('click',action);choices.append(b)}
+  function render(scene){dialog.querySelector('#mouse-title').textContent=people[scene.who];dialog.querySelector('#mouse-eyebrow').textContent=scene.move;dialog.querySelector('.mouse-narration').textContent=scene.narration;dialog.querySelector('.mouse-line').textContent=scene.line;choices.replaceChildren();dialog.scrollTop=0}
+  function focus(){choices.firstElementChild?.focus({preventScroll:true})}
+  function show(key,moveFocus=true){current=key;const scene=scenes[key];render(scene);if(scene.next){const next=scenes[scene.next];button('Vad svarar '+people[next.who]+'?',()=>show(scene.next))}else button('Följ samtalet från början',()=>show('c0'));if(scene.aside)button('Vad betyder pjäserna?',()=>aside(scene.aside));button('Var är Fenollar?',()=>aside('fenollar'));button('Vilken dikt bygger samtalet på?',()=>aside('poem'));button('Avsluta samtalet',()=>dialog.close(),'owl-menu');if(moveFocus)focus()}
+  function aside(key){render(asides[key]);button('Tillbaka till samtalet',()=>show(current));button('Avsluta samtalet',()=>dialog.close(),'owl-menu');focus()}
+  for(const key of Object.keys(people)){const b=document.createElement('button');b.type='button';b.id='talk-'+key;b.className='mouse-talk '+key;b.title='Prata med '+people[key];b.setAttribute('aria-label','Prata med '+people[key]);b.addEventListener('click',()=>{opener=b;show(key==='castellvi'?'c0':'v0',false);dialog.showModal()});plane.append(b)}
+  dialog.querySelector('.owl-close').addEventListener('click',()=>dialog.close());dialog.addEventListener('close',()=>opener?.focus({preventScroll:true}));
+})();

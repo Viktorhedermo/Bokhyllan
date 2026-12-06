@@ -1,0 +1,110 @@
+{
+  "title": "Svit 4",
+  "duration": 670.32,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Geometriska drömmar",
+      "start": 7.0,
+      "speech_start": 8.0,
+      "end": 68.52,
+      "source": "1- Geometriska drömmar.wav",
+      "source_trim_start_seconds": 0.16,
+      "source_trim_end_seconds": 61.68,
+      "gain_db": 8.0,
+      "first_word_offset": 1.0,
+      "last_word_offset": 59.92
+    },
+    {
+      "number": 2,
+      "title": "Farmaceuten",
+      "start": 72.92,
+      "speech_start": 73.92,
+      "end": 148.84,
+      "source": "2- Farmaceuten.wav",
+      "source_trim_start_seconds": 0.88,
+      "source_trim_end_seconds": 76.8,
+      "gain_db": 2.9,
+      "first_word_offset": 1.0,
+      "last_word_offset": 74.32
+    },
+    {
+      "number": 3,
+      "title": "till havet",
+      "start": 153.74,
+      "speech_start": 154.74,
+      "end": 216.22,
+      "source": "3- till havet.wav",
+      "source_trim_start_seconds": 0.6,
+      "source_trim_end_seconds": 63.08,
+      "gain_db": -0.03,
+      "first_word_offset": 1.0,
+      "last_word_offset": 60.88
+    },
+    {
+      "number": 4,
+      "title": "Kungen av Lajsputta",
+      "start": 220.62,
+      "speech_start": 221.62,
+      "end": 277.46,
+      "source": "4- Kungen av Lajsputta.wav",
+      "source_trim_start_seconds": 0.92,
+      "source_trim_end_seconds": 57.76,
+      "gain_db": 8.0,
+      "first_word_offset": 1.0,
+      "last_word_offset": 55.24
+    },
+    {
+      "number": 5,
+      "title": "Mörkrets omvandling",
+      "start": 282.86,
+      "speech_start": 283.86,
+      "end": 332.54,
+      "source": "5- Mörkrets omvandling.wav",
+      "source_trim_start_seconds": 0.7,
+      "source_trim_end_seconds": 50.38,
+      "gain_db": 4.05,
+      "first_word_offset": 1.0,
+      "last_word_offset": 48.08
+    },
+    {
+      "number": 6,
+      "title": "Latens",
+      "start": 337.44,
+      "speech_start": 338.44,
+      "end": 413.5,
+      "source": "6- Latens.wav",
+      "source_trim_start_seconds": 1.56,
+      "source_trim_end_seconds": 77.62,
+      "gain_db": 2.07,
+      "first_word_offset": 1.0,
+      "last_word_offset": 74.46
+    },
+    {
+      "number": 7,
+      "title": "Kvantmekanisk skogsbetraktelse",
+      "start": 417.9,
+      "speech_start": 418.9,
+      "end": 573.86,
+      "source": "7- Kvantmekanisk skogsbetraktelse.wav",
+      "source_trim_start_seconds": 1.18,
+      "source_trim_end_seconds": 157.14,
+      "gain_db": 2.93,
+      "first_word_offset": 1.0,
+      "last_word_offset": 154.36
+    },
+    {
+      "number": 8,
+      "title": "Skogsvandraren",
+      "start": 580.26,
+      "speech_start": 581.26,
+      "end": 657.32,
+      "source": "8- Skogsvandraren.wav",
+      "source_trim_start_seconds": 0.54,
+      "source_trim_end_seconds": 77.6,
+      "gain_db": 2.82,
+      "first_word_offset": 1.0,
+      "last_word_offset": 75.46
+    }
+  ]
+}

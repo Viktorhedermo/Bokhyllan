@@ -1,0 +1,71 @@
+{
+  "title": "Svit 3",
+  "duration": 622.84,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Europas pyramider",
+      "start": 7.0,
+      "speech_start": 8.0,
+      "end": 278.98,
+      "source": "1 - Europas pyramider.wav",
+      "source_trim_start_seconds": 4.22,
+      "source_trim_end_seconds": 276.2,
+      "gain_db": 0.98,
+      "first_word_offset": 1.0,
+      "last_word_offset": 270.38
+    },
+    {
+      "number": 2,
+      "title": "Jättarnas tid",
+      "start": 283.38,
+      "speech_start": 284.38,
+      "end": 293.22,
+      "source": "2 - Jättarnas tid.wav",
+      "source_trim_start_seconds": 0.16,
+      "source_trim_end_seconds": 10.0,
+      "gain_db": 8.0,
+      "first_word_offset": 1.0,
+      "last_word_offset": 8.72
+    },
+    {
+      "number": 3,
+      "title": "Laudes",
+      "start": 298.6,
+      "speech_start": 299.6,
+      "end": 481.96,
+      "source": "3 - Laudes.wav",
+      "source_trim_start_seconds": 1.16,
+      "source_trim_end_seconds": 184.52,
+      "gain_db": -5.0,
+      "first_word_offset": 1.0,
+      "last_word_offset": 181.76
+    },
+    {
+      "number": 4,
+      "title": "Damnatio ad bastias",
+      "start": 486.36,
+      "speech_start": 487.36,
+      "end": 555.94,
+      "source": "4 - Damnatio ad bastias.wav",
+      "source_trim_start_seconds": 1.26,
+      "source_trim_end_seconds": 70.84,
+      "gain_db": -5.0,
+      "first_word_offset": 1.0,
+      "last_word_offset": 67.98
+    },
+    {
+      "number": 5,
+      "title": "På vägen till Varnhem",
+      "start": 561.34,
+      "speech_start": 562.34,
+      "end": 609.84,
+      "source": "5 - På vägen till Varnhem.wav",
+      "source_trim_start_seconds": 0.8,
+      "source_trim_end_seconds": 49.3,
+      "gain_db": 6.58,
+      "first_word_offset": 1.0,
+      "last_word_offset": 46.9
+    }
+  ]
+}

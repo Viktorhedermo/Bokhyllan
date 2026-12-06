@@ -1,0 +1,104 @@
+{
+  "title": "Svit 5",
+  "duration": 850.4,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Rumsdissonans",
+      "start": 7.0,
+      "speech_start": 8.0,
+      "end": 56.8,
+      "source": "1 - Rumsdissonans.wav",
+      "source_trim_start_seconds": 0.84,
+      "source_trim_end_seconds": 50.64,
+      "gain_db": 8.0,
+      "first_word_offset": 1.0,
+      "last_word_offset": 48.2
+    },
+    {
+      "number": 2,
+      "title": "Nyanser av blått",
+      "start": 61.2,
+      "speech_start": 62.2,
+      "end": 136.08,
+      "source": "2 - Nyanser av blått.wav",
+      "source_trim_start_seconds": 0.52,
+      "source_trim_end_seconds": 75.4,
+      "gain_db": 3.63,
+      "first_word_offset": 1.0,
+      "last_word_offset": 73.28
+    },
+    {
+      "number": 3,
+      "title": "Röda skogen",
+      "start": 140.98,
+      "speech_start": 141.98,
+      "end": 537.98,
+      "source": "3 - Röda skogen.wav",
+      "source_trim_start_seconds": 0.2,
+      "source_trim_end_seconds": 397.2,
+      "gain_db": 6.19,
+      "first_word_offset": 1.0,
+      "last_word_offset": 395.4
+    },
+    {
+      "number": 4,
+      "title": "Väntan i ett rasande stillestånd",
+      "start": 542.38,
+      "speech_start": 543.38,
+      "end": 605.72,
+      "source": "4 - Väntan i ett rasande stillestånd.wav",
+      "source_trim_start_seconds": 0.06,
+      "source_trim_end_seconds": 63.4,
+      "gain_db": 6.99,
+      "first_word_offset": 1.0,
+      "last_word_offset": 61.74
+    },
+    {
+      "number": 5,
+      "title": "Människomönster",
+      "start": 611.12,
+      "speech_start": 612.12,
+      "end": 680.94,
+      "source": "5 - Människomönster.wav",
+      "source_trim_start_seconds": 0.08,
+      "source_trim_end_seconds": 69.9,
+      "gain_db": 5.31,
+      "first_word_offset": 1.0,
+      "last_word_offset": 68.22
+    },
+    {
+      "number": 6,
+      "title": "Belägring",
+      "start": 685.84,
+      "speech_start": 686.84,
+      "end": 780.92,
+      "source": "6 - Belägring.wav",
+      "source_trim_start_seconds": 0.3,
+      "source_trim_end_seconds": 95.38,
+      "gain_db": 5.19,
+      "first_word_offset": 1.0,
+      "last_word_offset": 93.48
+    },
+    {
+      "number": 7,
+      "title": "Jaguarhjärta",
+      "start": 785.32,
+      "speech_start": 786.32,
+      "end": 837.4,
+      "source": "7 - Jaguarhjärta.wav",
+      "source_trim_start_seconds": 0.78,
+      "source_trim_end_seconds": 52.86,
+      "gain_db": 5.99,
+      "first_word_offset": 1.0,
+      "last_word_offset": 50.48
+    }
+  ],
+  "unavailable": [
+    {
+      "title": "Orostider",
+      "source": "8 - Orostider.wav",
+      "reason": "Inspelningen innehåller enbart tystnad."
+    }
+  ]
+}

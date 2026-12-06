@@ -1,0 +1,52 @@
+{
+  "suites": [
+    {
+      "id": 1,
+      "title": "Svit 1",
+      "audio": "audio/svit-1/svit-1-ethereal-vinyl-v2.mp3",
+      "chapters": "audio/svit-1/kapitel.json",
+      "duration": 590.2,
+      "count": 10
+    },
+    {
+      "id": 2,
+      "title": "Svit 2",
+      "audio": "audio/svit-2/svit-2-mix.mp3",
+      "chapters": "audio/svit-2/kapitel.json",
+      "duration": 356.58,
+      "count": 6
+    },
+    {
+      "id": 3,
+      "title": "Svit 3",
+      "audio": "audio/svit-3/svit-3-mix.mp3",
+      "chapters": "audio/svit-3/kapitel.json",
+      "duration": 622.84,
+      "count": 5
+    },
+    {
+      "id": 4,
+      "title": "Svit 4",
+      "audio": "audio/svit-4/svit-4-mix.mp3",
+      "chapters": "audio/svit-4/kapitel.json",
+      "duration": 670.32,
+      "count": 8
+    },
+    {
+      "id": 5,
+      "title": "Svit 5",
+      "audio": "audio/svit-5/svit-5-mix.mp3",
+      "chapters": "audio/svit-5/kapitel.json",
+      "duration": 850.4,
+      "count": 7
+    },
+    {
+      "id": 6,
+      "title": "Engelsk skyttegravslyrik",
+      "audio": "audio/engelsk-skyttegravslyrik/engelsk-skyttegravslyrik-mix.mp3",
+      "chapters": "audio/engelsk-skyttegravslyrik/kapitel.json",
+      "duration": 786.72,
+      "count": 8
+    }
+  ]
+}

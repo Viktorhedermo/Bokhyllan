@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#261b16">
+  <title>K antikvariat · Viktor Hedermos bibliotek</title>
+  <link rel="stylesheet" href="innergard.css?v=7">
+  <link rel="stylesheet" href="antikvariat.css?v=4">
+  <link rel="stylesheet" href="conversation.css">
+  <script src="antikvariat.js?v=8" defer></script>
+  <link rel="stylesheet" href="skatans-nyckel.css">
+  <script src="skatans-nyckel.js?v=9" defer></script>
+</head>
+<body class="antiquarian-room">
+  <main aria-label="K antikvariat">
+    <div class="courtyard-scene">
+      <img class="courtyard-view" src="antikvariat-interior-med-hundar.png" width="1672" height="941" alt="I det gamla antikvariatet står en äldre bokhandlare i stråhatt med rött band bakom en nött trädisk. Varmt lampljus faller över hyllor fyllda med gamla böcker. Bredvid stolen längst in ligger två mexikanska nakenhundar i en flätad korg.">
+      <button id="bookseller" class="shop-hotspot" type="button" aria-label="Prata med antikvarien" aria-haspopup="dialog" aria-controls="bookseller-dialog" title="Prata med antikvarien"></button>
+      <button id="shop-bell" class="shop-hotspot" type="button" aria-label="Ring på ringklockan"></button>
+      <a id="register-book" class="shop-hotspot" href="antikvariat-register.html" aria-label="Öppna bokregistret" title="Öppna bokregistret"></a>
+      <a id="hemliga-boken" class="shop-hotspot" data-cryptex-required href="antikvariat-hemliga-boken.html" aria-label="Öppna boken längst till höger på disken" title="Öppna boken"></a>
+    </div>
+    <a class="return-link" href="innergarden.html#antikvariat-port"><span aria-hidden="true">←</span> Till innergården</a>
+    <!-- CC0: "service bell ring" by AlaskaRobotics, https://freesound.org/s/221515/ -->
+    <audio id="shop-bell-sound" src="audio/antikvariat-ringklocka.mp3" preload="auto"></audio>
+    <dialog class="conversation" id="bookseller-dialog" aria-labelledby="bookseller-title">
+      <header><h2 id="bookseller-title">Antikvarien</h2><form method="dialog"><button class="conversation-close" aria-label="Stäng samtalet">×</button></form></header>
+      <p id="bookseller-speech" aria-live="polite"></p>
+      <template id="bookseller-availability">Den finns på många ställen. Du hittar den exempelvis på <a href="https://libris.kb.se/5fc37p0f3t5knlz7">biblioteket</a> eller i <a href="https://www.adlibris.com/sv/bok/en-sang-till-den-som-fortfarande-pundar-9789198366839">bokhandeln</a>.</template>
+      <div class="conversation-choices">
+        <button type="button" data-stage="welcome about" data-next="advice">Har du något att rekommendera?</button>
+        <button type="button" data-stage="advice" data-next="recommendation" hidden>Jag förstår, så vad rekommenderar du?</button>
+        <button type="button" data-stage="welcome" data-next="about">Vad är det här för plats?</button>
+        <button type="button" data-stage="recommendation" data-next="availability" hidden>vart kan jag hitta den?</button>
+        <button type="button" data-stage="welcome advice recommendation about availability" data-next="shelves">Jag tittar gärna runt.</button>
+        <a href="antikvariat-register.html" data-stage="shelves" hidden>Öppna bokregistret</a>
+      </div>
+    </dialog>
+  </main>
+</body>
+</html>

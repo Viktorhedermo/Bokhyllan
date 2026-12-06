@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Kyrkorummet · Viktor Hedermos bibliotek</title>
+  <link rel="stylesheet" href="innergard.css?v=15">
+  <link rel="stylesheet" href="conversation.css">
+  <link rel="stylesheet" href="skatans-nyckel.css">
+  <script src="skatans-nyckel.js?v=9" defer></script>
+</head>
+<body>
+  <main aria-label="Kyrkorummet">
+    <div class="courtyard-scene" data-church-room>
+      <img class="courtyard-view" src="kyrkorummet-med-ana-v2.png" width="1672" height="941" alt="I ett gammalt kyrkorum faller dagsljuset genom ett högt fönster över valv, stenpelare och rader av trästolar. Fjärilar med utbredda vingar syns i luften. Till höger står Ana i en brun kåpa i predikstolen.">
+      <button id="talk-ana" class="ana-hotspot" type="button" aria-label="Lyssna på Ana" aria-haspopup="dialog" aria-controls="ana-dialog" title="Lyssna på Ana"></button>
+    </div>
+    <p class="church-room-locked">Kyrkporten är låst.</p>
+    <a class="return-link" href="granden.html#kyrkport"><span aria-hidden="true">←</span> Till gränden</a>
+    <dialog class="conversation ana-dialog" id="ana-dialog" aria-labelledby="ana-title">
+      <header>
+        <h2 id="ana-title">Ana</h2>
+        <form method="dialog"><button class="conversation-close" type="submit" aria-label="Stäng dialogrutan">×</button></form>
+      </header>
+      <div class="ana-reading" role="region" aria-label="Dikt och källhänvisning" tabindex="0">
+        <blockquote><p>En kyrka full med fjärilar
+Ikoner dammiga av pollen,
+Indränkt i förgiftad tystnad
+Störd av vingars rörelse
+Långsamma, rytmiska;
+En kyrka i vilken
+Antenner
+Böjer sina toppar
+Blint vidrör altaret,
+Medan ljuset
+Det försvinnande ljuset syns
+Ovanför det egendomliga prasslet
+Av helgonens klädnader
+Och vingar...
+Jag sitter i kyrkbänken stel
+Livrädd att deras flykt
+Skall vidröra mig,
+Och jag förstår varför jag vet allting -
+Jag gjorde en klumpig teckning
+På vingarna
+I min barndom
+När jag just lärt mig skriva,
+Kyrkan mycket senare,
+Glömsk,
+På samma papper...</p></blockquote>
+        <footer><cite>Ana Blandiana - En kyrka full av fjärilar, Symposion bokförlag, 1990</cite></footer>
+      </div>
+    </dialog>
+  </main>
+  <audio id="church-music" preload="none" src="audio/ljus-over-sten.mp3"></audio>
+  <script>
+    (() => {
+      const ana = document.getElementById('talk-ana');
+      const dialog = document.getElementById('ana-dialog');
+      const reading = dialog.querySelector('.ana-reading');
+      const music = document.getElementById('church-music');
+      const room = document.documentElement;
+      music.volume = 0.53;
+
+      async function startMusic() {
+        if (!room.hasAttribute('data-church-door-unlocked') || music.ended || !music.paused) return;
+        try {
+          await music.play();
+        } catch (error) {
+          if (error.name === 'NotAllowedError') {
+            document.addEventListener('click', startAfterInteraction, true);
+            document.addEventListener('keydown', startAfterInteraction, true);
+          }
+        }
+      }
+
+      function clearInteractionListeners() {
+        document.removeEventListener('click', startAfterInteraction, true);
+        document.removeEventListener('keydown', startAfterInteraction, true);
+      }
+
+      function startAfterInteraction(event) {
+        if (event.target.closest('a[href]')) return;
+        clearInteractionListeners();
+        startMusic();
+      }
+
+      window.addEventListener('pageshow', startMusic);
+      window.addEventListener('pagehide', () => {
+        clearInteractionListeners();
+        music.pause();
+      });
+
+      ana.addEventListener('click', () => {
+        dialog.showModal();
+        reading.scrollTop = 0;
+      });
+      dialog.addEventListener('close', () => ana.focus({ preventScroll: true }));
+    })();
+  </script>
+</body>
+</html>
+

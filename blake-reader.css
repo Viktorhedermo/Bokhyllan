@@ -1,0 +1,60 @@
+body.blake-reading #spread>.leaf{padding:26px clamp(20px,3vw,40px) 18px;overflow:hidden;scrollbar-width:none}
+body.blake-reading .blake-page-body{flex:0 0 auto;min-width:0}
+body.blake-reading .poem-title{font-size:21px;line-height:1.3;font-weight:400;letter-spacing:.01em;margin:0 0 16px}
+body.blake-reading .poem-text{font-size:16px;line-height:24px;white-space:pre-wrap;overflow-wrap:break-word;margin:0;tab-size:4}
+body.blake-reading .blake-running{font-size:11px;line-height:16px;letter-spacing:.09em;text-transform:uppercase;color:#806c53;margin:0 0 10px}
+body.blake-reading .folio{flex:0 0 auto;font-size:11px;line-height:16px;padding-top:16px;margin-top:auto}
+body.blake-reading .blake-title,body.blake-reading .blake-section{margin:auto 0;text-align:center;flex:0 0 auto}
+body.blake-reading #spread .blake-title{margin:clamp(24px,7vh,60px) 0 auto}
+body.blake-reading .blake-title h3{font-size:28px;font-weight:400;line-height:1.35;letter-spacing:.015em;margin:0 0 26px;overflow-wrap:break-word}
+body.blake-reading .blake-title p{font-size:16px;line-height:1.5;margin:0}
+body.blake-reading .cover-title{font-size:clamp(1.25rem,3vw,1.8rem)}
+body.blake-reading .blake-section h3{font-size:27px;font-weight:400;line-height:1.4;letter-spacing:.04em;margin:0}
+.blake-toc-link{display:flex;justify-content:space-between;gap:12px;color:#30251e;text-decoration:none;border-bottom:1px solid #a68d7033;padding:7px 2px;font-size:14px;line-height:20px}
+.blake-toc-link:hover{text-decoration:underline;text-underline-offset:3px;background:#cfb99533}
+.blake-toc-link:focus-visible{outline:2px solid #8f6b39;outline-offset:1px}
+.blake-toc-link.blake-toc-section{font-size:13px;font-weight:600;letter-spacing:.04em;padding-top:12px}
+.blake-toc-number{color:#806c53;white-space:nowrap;font-size:12px}
+body.blake-reading .contents .blake-toc-link{padding:9px 2px;font-size:15px;line-height:22px}
+body.blake-reading .contents .blake-toc-section{margin-top:10px}
+@media(max-width:900px){body.blake-reading #spread>.leaf{padding:22px 22px 16px}body.blake-reading .poem-title{font-size:20px}body.blake-reading .blake-title h3{font-size:25px}}
+@media(max-height:540px){body.blake-reading #spread>.leaf{padding:12px 18px 10px}body.blake-reading .poem-text{font-size:15px;line-height:21px}body.blake-reading .poem-title{font-size:18px;margin-bottom:9px}body.blake-reading .blake-running{font-size:10px;line-height:13px;margin-bottom:6px}body.blake-reading .folio{padding-top:8px;font-size:10px;line-height:13px}body.blake-reading .blake-title h3{font-size:23px;margin-bottom:18px}body.blake-reading .blake-section h3{font-size:23px}.blake-toc-link{font-size:13px;line-height:18px;padding:5px 2px}}
+
+/* Give Baudelaire and Rilke a traditional upper page margin; typesetting measures this space. */
+body.blake-reading.classic-poetry-reading #spread>.leaf{padding-top:48px}
+@media(max-width:900px){body.blake-reading.classic-poetry-reading #spread>.leaf{padding-top:38px}}
+@media(max-height:540px){body.blake-reading.classic-poetry-reading #spread>.leaf{padding-top:28px}}
+
+body.blake-reading.classic-poetry-reading .blake-running{display:none}
+
+/* Keep the smaller first text line below the heading's upper alignment. */
+body.blake-reading.classic-poetry-reading .blake-page-body:not(:has(.poem-title))>.poem-text{padding-top:6px}
+
+/* Section headings share the upper text boundary of the facing poem page. */
+body.blake-reading.classic-poetry-reading .blake-section{margin:0 0 auto}
+
+body.tidsmaskinen-reading .blake-running{display:none}
+body.tidsmaskinen-reading .blake-section h3{font-size:clamp(2rem,5vw,4.5rem);line-height:1.2}
+body.tidsmaskinen-reading #spread .blake-title h3{font-size:clamp(1.5rem,2.6vw,2rem)}
+
+/* Align Tidsmaskinen's headings and continued verse at the same upper page boundary. */
+body.blake-reading.tidsmaskinen-reading #spread>.leaf{padding-top:48px}
+@media(max-width:900px){body.blake-reading.tidsmaskinen-reading #spread>.leaf{padding-top:38px}}
+@media(max-height:540px){body.blake-reading.tidsmaskinen-reading #spread>.leaf{padding-top:28px}}
+body.tidsmaskinen-reading .continuation-heading{visibility:hidden}
+
+/* Personal books on the upper shelf, in reading order. */
+#open-detoppna{left:12.1%;height:24.6%}
+#open-klosteroga{left:17.2%;height:25.4%}
+#open-hnefatafl{left:22.3%}
+.klosteroga-book .spine-image{filter:sepia(.75) hue-rotate(-62deg) saturate(1.5) brightness(.85) drop-shadow(7px 3px 4px #0009)}
+.front-cover[data-book="klosteroga"] .cover-front-face{background-color:#4d2532}
+.front-cover[data-book="klosteroga"] .cover-back-face{border-color:#4d2532}
+.detoppna-book .spine-image{filter:hue-rotate(85deg) saturate(.7) brightness(.95) drop-shadow(7px 3px 4px #0009)}
+.detoppna-book .spine-title-sharp{font-size:8.8cqh}
+
+#open-book,#open-detoppna,#open-klosteroga,#open-hnefatafl{width:5.1%;min-width:0}
+#open-book>.spine,#open-detoppna>.spine,#open-klosteroga>.spine,#open-hnefatafl>.spine{width:100%;min-width:0}
+
+body.blake-reading.detoppna-reading .blake-section h3{font-size:16px;line-height:24px;letter-spacing:0;font-weight:400}
+@media(max-height:540px){body.blake-reading.detoppna-reading .blake-section h3{font-size:15px;line-height:21px}}

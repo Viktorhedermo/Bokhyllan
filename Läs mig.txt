@@ -1,0 +1,35 @@
+BIBLIOTEKET
+
+Öppna index.html i en webbläsare. Hemsidan fungerar utan internet.
+Klicka på någon av de två bokryggarna för att öppna boken.
+Bläddra med knappar, piltangenter eller svep på mobilen.
+Till bokhyllan stänger boken.
+
+Böcker av Viktor Hedermo:
+Tidsmaskinen — 41 dikter i fem delar.
+Ett parti Hnefatafl — hela det bifogade manuset, med ursprungliga rubriker, radbrytningar och kursivering.
+
+Längre boksidor kan rullas. Bokens läsposition finns kvar medan sidan är öppen.
+Hemsidan är ännu inte publicerad på internet.
+
+Bokryggarna skapades med ImageGen: realistiska svarta bokryggar i linne, vit titel och författarnamn, rundad bindning, lätt slitage, varmt ljus från vänster och transparent bakgrund. Bokhyllan är en ImageGen-bild av en tom gammal valnötsbokhylla med tre hyllplan.
+
+Innehållsförteckningen finns i Tidsmaskinen. Ett parti Hnefatafl läses enbart genom att bläddra.
+
+Ett parti Hnefatafl har uppdaterats till brunt läder med vit text. Bilden redigerades med ImageGen för att bevara titel och form och ge lädret struktur, patina och lätt slitna kanter. Tidsmaskinens bokrygg är svart.
+
+Bokryggarnas vita titlar och författarnamn visas nu som riktig webbläsartext för bättre skärpa. ImageGen användes för att ta bort bildtexten från materialbilderna och bevara linne, läder, form och ljus.
+
+Bakgrunden är nu en mörkgrön biblioteksvägg med diskret puts, varmt sidoljus och mjuk skugga bakom bokhyllan. Väggbilden skapades med ImageGen med instruktionen: tom skogsgrön putsvägg, fint material, lätt patina, varmt naturligt ljus från övre vänster, inga objekt eller text.
+
+Bokhyllan står nu på ett trägolv med perspektiv, golvlist och kontaktskugga. ImageGen användes för det tomma bibliotekets åldrade ekgolv framför grön putsvägg, varmt ljus från vänster och inga möbler eller föremål.
+
+Panoramarum: dra med mus eller finger åt sidorna. Knapparna längst ned tittar åt vänster/höger eller återgår till bokhyllan. Piltangenter och Hem fungerar också när ingen bok är öppen.
+
+360-gradersroteringen har tagits bort. Det tidigare panoramat åt vänster och höger är återställt.
+
+Fyrkantigt rum: panoramat har ersatts med perspektivprojekterade väggar, golv och tak. Bokhyllan har gavlar, hyllplan och bakstycke med djup, och böckerna följer hyllans geometri. Dragning och navigering roterar nu hela rummets gemensamma perspektiv. Inredningen är enklare än panoramabildens. Tidigare version finns bevarad som arbetskopia.
+
+Fönster, fåtölj och skrivbord är placerade på fasta platser i rummet. Fotorealistiska bilder utan bakgrund följer rummets perspektiv från den fasta utsiktspunkten.
+
+Återställning: panorering, rotation och 3D-rum har tagits bort. Biblioteket visas som en fast vy framifrån med fönster och fåtölj till vänster, skrivbord till höger och den ursprungliga bokhyllan i mitten. Alla böcker och läsfunktioner är bevarade.

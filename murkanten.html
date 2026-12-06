@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#202630">
+  <title>På murkanten · Viktor Hedermos bibliotek</title>
+  <link rel='stylesheet' href='innergard.css?v=15'>
+  <link rel='stylesheet' href='owl.css?v=5'>
+  <link rel="stylesheet" href="antikvariat.css?v=3">
+  <link rel="stylesheet" href="conversation.css">
+  <script src="antikvariat.js?v=8" defer></script>
+  <link rel="stylesheet" href="skatans-nyckel.css">
+  <script src="skatans-nyckel.js?v=9" defer></script>
+</head>
+<body>
+  <main aria-label="På murkanten">
+    <div class="courtyard-scene">
+      <img class="courtyard-view" src="murkanten-med-skatbo.png" width="1672" height="941" alt="Från murkanten ser du ner på en stenlagd innergård och en källardörr som står på glänt. Porten längst till vänster står också lite på glänt. En skata sitter i sitt bo mellan de övre fönstren till vänster. Ugglan sitter på muren till höger.">
+      <button class="magpie-key magpie-key--wall" type="button" data-pickup-magpie-key aria-label="Ta guldnyckeln i skatans bo" title="Ta guldnyckeln"><img src="skatans-guldnyckel-i-boet.png" alt="" draggable="false"></button>
+      <span class="antiquarian-sign antiquarian-sign--wall"><span class="antiquarian-sign-lettering">Kumla antikvariat</span></span>
+      <span class="antiquarian-sign antiquarian-open-sign antiquarian-open-sign--wall"><span class="antiquarian-sign-lettering antiquarian-open-sign-lettering">Öppet :<br>Nu !</span></span>
+      <a id="antikvariat-port" class="antiquarian-door antiquarian-door--wall" href="antikvariat.html" aria-label="Gå in i Kumla antikvariat" title="Gå in i Kumla antikvariat"></a>
+      <a id="grandsport" class="alley-door alley-door--wall" href="granden.html" aria-label="Öppna vänsterporten och gå ut i gränden" title="Ut i gränden"></a>
+      <button id="wall-owl" class="wall-owl" type="button" aria-label="Prata med ugglan" aria-haspopup="dialog" aria-controls="owl-descent" title="Prata med ugglan"></button>
+    </div>
+    <a class="return-link" href="tradgard.html#stegen"><span aria-hidden="true">←</span> Ner för stegen</a>
+  </main>
+  <dialog id="owl-descent" class="owl-conversation owl-descent" aria-labelledby="owl-name" aria-describedby="owl-question">
+    <header class="owl-header"><h2 id="owl-name">Ugglan</h2></header>
+    <p id="owl-question" class="owl-verse">Behöver du hjälp att komma ner?</p>
+    <form class="owl-choices" method="dialog">
+      <a href="innergarden.html">Ja</a>
+      <button type="submit" autofocus>Nej</button>
+    </form>
+  </dialog>
+  <script>
+    (() => {
+      const wallUrl = new URL(location.href);
+      const owl = document.querySelector('#wall-owl');
+      const descent = document.querySelector('#owl-descent');
+      const courtyardLink = descent.querySelector('a');
+      const courtyardUrl = new URL(courtyardLink.href);
+      const shopUrl = new URL(document.querySelector('#antikvariat-port').href);
+      const registerUrl = new URL('antikvariat-register.html', shopUrl);
+      const routes = new Set([wallUrl.pathname, courtyardUrl.pathname, shopUrl.pathname, registerUrl.pathname]);
+      const wall = { title: document.title, main: document.querySelector('main') };
+      const views = new Map([[wallUrl.pathname, wall]]);
+      let current = wall;
+      let navigation = 0;
+
+      async function loadView(url) {
+        const response = await fetch(url);
+        if (!response.ok) throw new Error('Vyn kunde inte laddas.');
+        const page = new DOMParser().parseFromString(await response.text(), 'text/html');
+        const main = page.querySelector('main');
+        if (!main) throw new Error('Vyns innehåll saknas.');
+        const view = { title: page.title, main: document.importNode(main, true) };
+        if (url.pathname === shopUrl.pathname) initializeAntiquarian(view.main);
+        views.set(url.pathname, view);
+        return view;
+      }
+
+      function show(view, url) {
+        if (descent.open) descent.close();
+        if (view === current) return;
+        current.main.querySelector('dialog[open]')?.close();
+        current.main.replaceWith(view.main);
+        current = view;
+        document.title = view.title;
+        document.body.classList.toggle('antiquarian-room', url.pathname === shopUrl.pathname);
+        document.body.classList.toggle('register', url.pathname === registerUrl.pathname);
+        const destination = url.hash && document.getElementById(url.hash.slice(1));
+        const returnLink = view.main.querySelector('.return-link, a[href="antikvariat.html"]');
+        (destination || (view === wall ? owl : returnLink))?.focus({ preventScroll: true });
+      }
+
+      async function navigate(url) {
+        const request = ++navigation;
+        try {
+          const view = views.get(url.pathname) || await loadView(url);
+          if (request !== navigation) return;
+          history.pushState(null, '', url);
+          show(view, url);
+        } catch {
+          if (request === navigation) location.assign(url);
+        }
+      }
+
+      owl.addEventListener('click', () => descent.showModal());
+      document.addEventListener('click', (event) => {
+        if (event.defaultPrevented || event.button !== 0 ||
+            event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        const link = event.target.closest('a');
+        if (!link || (link !== courtyardLink && !current.main.contains(link))) return;
+        const url = new URL(link.href);
+        if (url.origin !== wallUrl.origin || !routes.has(url.pathname)) return;
+        event.preventDefault();
+        navigate(url);
+      });
+
+      window.addEventListener('popstate', () => {
+        navigation++;
+        const url = new URL(location.href);
+        const view = views.get(url.pathname);
+        if (view) show(view, url);
+      });
+    })();
+  </script>
+  <!-- Debussy: Rêverie. MIDI efter Neco, https://pianomi.app/sheet-music/debussy-reverie/ (Public Domain Mark 1.0).
+       Tonprover av Alexander Holm: Salamander Grand Piano v3, https://github.com/sfzinstruments/SalamanderGrandPiano
+       CC BY 3.0 https://creativecommons.org/licenses/by/3.0/. Tonproverna har tonhöjdsjusterats och mixats. -->
+  <audio id="wall-music" src="audio/debussy-reverie-flygel.wav" preload="none" loop></audio>
+  <script>
+    (() => {
+      const music = document.querySelector('#wall-music');
+      music.volume = 0.17;
+
+      function play() {
+        if (music.paused) music.play().catch(() => {});
+      }
+
+      document.addEventListener('click', play, true);
+      document.addEventListener('keydown', play, true);
+      window.addEventListener('pageshow', play);
+      window.addEventListener('pagehide', () => music.pause());
+    })();
+  </script>
+</body>
+</html>
